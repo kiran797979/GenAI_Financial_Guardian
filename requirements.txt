@@ -1,0 +1,31 @@
+# GenAI Financial Guardian - Requirements
+# Python 3.11+
+
+# Web Framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.12
+
+# AI & LLM - Updated for compatibility
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+openai>=1.50.0
+
+# Vector Database
+faiss-cpu==1.9.0
+
+# Data Processing
+pandas>=2.1.4
+numpy>=1.26.3
+
+# PDF Processing
+pdfplumber>=0.10.3
+PyPDF2>=3.0.1
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Utilities
+tiktoken>=0.5.2
+aiofiles==23.2.1

@@ -1,0 +1,137 @@
+# Financial Knowledge Base for GenAI Financial Guardian
+# This document contains financial advice and guidelines used for RAG-based recommendations
+
+## Personal Finance Fundamentals
+
+### The 50/30/20 Budget Rule
+A popular budgeting framework suggests allocating your after-tax income as follows:
+- 50% for Needs: Essential expenses like rent, utilities, groceries, insurance, and minimum debt payments
+- 30% for Wants: Non-essential expenses like dining out, entertainment, shopping, and hobbies
+- 20% for Savings: Emergency fund, retirement savings, investments, and extra debt payments
+This rule provides a simple framework for balanced financial management.
+
+### Emergency Fund Guidelines
+Financial experts recommend maintaining an emergency fund covering 3-6 months of essential expenses. This fund should be easily accessible in a savings account and used only for true emergencies like job loss, medical expenses, or urgent home repairs. Building this fund should be a priority before aggressive investing.
+
+## Spending Category Guidelines
+
+### Food and Dining
+Food expenses should typically comprise 10-15% of your budget. Tips for managing food costs:
+- Plan meals weekly and create shopping lists
+- Cook at home more often; restaurant meals cost 3-5x home-cooked meals
+- Limit food delivery services which add 20-30% in fees
+- Use grocery store loyalty programs and coupons
+- Avoid shopping when hungry to prevent impulse purchases
+
+### Transportation and Travel
+Transportation costs should ideally be under 15% of income. Consider:
+- Public transit can save thousands annually compared to car ownership
+- Carpooling and ride-sharing reduce per-trip costs
+- Regular vehicle maintenance prevents expensive repairs
+- Compare gas prices using apps before filling up
+- For longer trips, book travel in advance for better rates
+
+### Subscription Management
+The average person spends $200+ monthly on subscriptions, often forgetting about many of them:
+- Audit all subscriptions quarterly
+- Cancel services unused for 30+ days
+- Share family plans when possible
+- Use free alternatives when available
+- Beware of free trials that convert to paid subscriptions
+
+### Shopping and Retail
+Retail therapy can quickly derail budgets:
+- Implement a 24-48 hour waiting period for non-essential purchases over $50
+- Unsubscribe from retail marketing emails
+- Use price tracking tools for major purchases
+- Buy quality items that last longer
+- Consider second-hand options for certain items
+
+## Debt Management
+
+### EMI and Loan Guidelines
+Total EMI payments should not exceed 35-40% of monthly income. Warning signs:
+- EMI exceeding 50% of income indicates severe debt stress
+- Multiple loans increase financial vulnerability
+- High-interest debt should be prioritized for payoff
+- Avoid taking new loans to pay existing ones
+
+### Debt Payoff Strategies
+Two popular methods for paying off debt:
+1. Avalanche Method: Pay minimum on all debts, put extra money toward highest interest rate debt
+2. Snowball Method: Pay minimum on all debts, put extra money toward smallest balance first
+The avalanche method saves more money, while snowball provides psychological wins.
+
+### Credit Card Best Practices
+- Pay full balance monthly to avoid interest charges
+- Keep credit utilization below 30% of limit
+- Never pay only the minimum payment long-term
+- Avoid cash advances due to high fees
+- Review statements for fraudulent charges
+
+## Risk Warning Signs
+
+### Financial Red Flags
+Watch for these warning signs in spending patterns:
+- Expenses consistently exceeding income
+- Growing credit card balances
+- Using credit for basic necessities
+- No emergency fund
+- Skipping bills or making late payments
+- Taking loans to pay other loans
+
+### High-Risk Spending Patterns
+Certain spending patterns indicate financial stress:
+- Frequent ATM withdrawals (poor tracking)
+- Gambling or lottery expenses
+- Excessive subscription services
+- Regular overdraft fees
+- Impulse purchases over 10% of income
+
+## Savings and Investment Basics
+
+### Savings Rate Benchmarks
+- Minimum recommended: 10% of income
+- Healthy savings rate: 15-20% of income
+- Aggressive wealth building: 25%+ of income
+- FIRE (Financial Independence) targeting: 50%+ of income
+
+### Investment Priority Order
+1. Employer 401(k) match (free money)
+2. High-interest debt payoff
+3. Emergency fund (3-6 months expenses)
+4. Max out retirement accounts
+5. Taxable investment accounts
+
+## Behavioral Finance Tips
+
+### Avoiding Financial Mistakes
+Common cognitive biases affecting money decisions:
+- Present bias: Preferring immediate rewards over future benefits
+- Anchoring: Judging prices based on initial number seen
+- Herd mentality: Following others' financial decisions
+- Loss aversion: Feeling losses more strongly than equivalent gains
+
+### Building Good Financial Habits
+- Automate savings and bill payments
+- Review finances weekly (15-minute money date)
+- Set specific, measurable financial goals
+- Track net worth monthly
+- Celebrate financial milestones
+
+## Income Optimization
+
+### Increasing Income Streams
+Beyond cutting expenses, consider:
+- Negotiating salary (average 5-10% increase possible)
+- Developing marketable skills
+- Side hustles or freelance work
+- Passive income through investments
+- Selling unused items
+
+### Tax Efficiency
+- Maximize tax-advantaged accounts
+- Track deductible expenses
+- Consider tax-loss harvesting
+- Understand your tax bracket
+- Consult professionals for complex situations
